@@ -114,7 +114,7 @@ export default function HomeScreen() {
                   <>
                     <Text style={[styles.boardTitle, compact && styles.boardTitleCompact]}>今日のスケジュール</Text>
                     <View style={styles.scheduleLine}><Text style={styles.time}>10:00</Text><Text style={styles.scheduleText}>企画会議</Text></View>
-                    {!compact && <View style={styles.scheduleLine}><Text style={styles.time}>14:00</Text><Text style={styles.scheduleText}>打ち合わせ</Text></View>}
+                    <View style={styles.scheduleLine}><Text style={styles.time}>14:00</Text><Text style={styles.scheduleText}>打ち合わせ</Text></View>
                     <View style={styles.boardRule} />
                     <Text style={[styles.boardTitle, compact && styles.boardTitleCompact]}>今日のタスク</Text>
                     <View style={styles.taskGrid}>
